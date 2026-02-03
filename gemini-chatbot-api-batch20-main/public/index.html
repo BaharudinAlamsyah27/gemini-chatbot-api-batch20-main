@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>English Buddy AI 2.0</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="background-blob"></div>
+  
+  <div class="container glass-effect">
+    <div class="header">
+      <div class="header-info">
+        <i class="fa-solid fa-robot bot-icon"></i>
+        <div>
+            <h1>English Buddy</h1>
+            <span class="status">Online • Voice Enabled</span>
+        </div>
+      </div>
+      <button id="clear-btn" title="Hapus Chat"><i class="fa-solid fa-trash"></i></button>
+    </div>
+
+    <div id="chat-box" class="chat-box"></div>
+    
+    <div class="typing-indicator" id="typing-indicator" style="display: none;">
+        <span></span><span></span><span></span>
+    </div>
+
+    <form id="chat-form">
+      <button type="button" id="mic-btn" class="icon-btn"><i class="fa-solid fa-microphone"></i></button>
+      <input type="text" id="user-input" placeholder="Type or speak..." autocomplete="off" />
+      <button type="submit" id="send-btn"><i class="fa-solid fa-paper-plane"></i></button>
+    </form>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
